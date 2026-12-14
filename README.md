@@ -44,7 +44,8 @@ Po flashowaniu, hulajnoga nie będzie mogla się ruszyć, bo musisz ustawic wart
 
 Możesz użyc tych, co podałem na dole:
 
-*W nowszych wersjach SHFW (od 3.12) istnieje funkcja "Automatic Field Weakening". Zalecam wlaczyc ta opcje, niz mieszac sie w manualnych ustawieniach FW. Automatic FW ma o wiele lepszy performance niz Manual FW *
+*W nowszych wersjach SHFW (od 3.12) istnieje funkcja "Automatic Field Weakening". Zalecam wlaczyc ta opcje, niz mieszac sie w manualnych ustawieniach FW. Automatic FW ma o wiele lepszy performance niz Manual FW*
+To rowniez nie oznacza, ze nie mozna manualnie ustawiac sobie Field Weakening. Automatic Field Weak. moze przyszpeszyc o kilka km/h twoja hulajnoge
 
 #### $${\color{red}Xiaomi Mi Pro 2 }$$
 -Throttle
@@ -134,6 +135,7 @@ Field Weakening
 
 
 (te ustawienią możesz użyc by osiągnąć maksymalną prędkość tej oto danej hulajnogi, jeżeli tego nie chcesz, mozesz zmienić ustawienia throttle i field weakening)
+**Nie ponosimy zadnej odpowiedzialnosci za to, czy to ci zepsuje hulajnoge. Wszystko robisz na swoja odpowiedzialnosc.**
 
 
 
