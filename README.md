@@ -20,7 +20,7 @@ Wspierane hulajnogi elektryczne:
 Do zainstalowania SHFW potrzebujesz aplikacji Scooter Hacking Utility, którą możesz pobrac na Google Play lub plik APK na stronie https://utility.cfw.sh/ 
 
 ![image](https://github.com/user-attachments/assets/04f3ede9-b9f4-4522-95dc-113751e54437)
-* gdy jesteś na stronie, klikasz download apk. i instalujesz aplikacje *
+* gdy jesteś na stronie, klikasz download apk i instalujesz aplikacje. *
   
 # Upewnij się, że twoja wersja BLE nie przekracza 1.5.5 
 Jeżeli twoja wersja BLE jest wyższa niż 1.5.5, lub na ekranie pokazuje się "Restricted BLE Firmware Detected" Musisz zrobić downgrade BLE ST-Linkiem V2
@@ -31,7 +31,7 @@ Gdy się upewniłeś, że twoja wersja BLE jest niższa niz 1.5.5, możesz zacz�
 ![image](https://github.com/user-attachments/assets/91ea4823-4434-4606-9a05-0a4315dbe7c7)
 Przechodzisz do zakładki "FLASH", i klikasz "Install/Update SHFW".
 ![image](https://github.com/user-attachments/assets/11525206-18e6-4f2c-920e-5a9a69747472)
-Po kliknięciu "install/update SHFW", klikasz w tą wersje, ktorą chcesz pobrać. Na czas publikacji tego poradnika znajduje się jedna wersja SHFW, co widać na zdjęciu.
+Po kliknięciu "install/update SHFW", klikasz w tą wersje, ktorą chcesz pobrać. W czasie publikacji tego poradnika znajduje się jedna wersja SHFW, co widać na zdjęciu.
 Teraz zacznie się proces flashowania,
 #### POD ŻADNYM POZOREM, NIE WYŁACZAJ HULAJNOGI I MIEJ SWÓJ TELEFON BLISKO HULANOGI !!! 
 
@@ -44,7 +44,7 @@ Po flashowaniu, hulajnoga nie będzie mogla się ruszyć, bo musisz ustawic wart
 
 Możesz użyc tych, co podałem na dole:
 
-
+*W nowszych wersjach SHFW (od 3.12) istnieje funkcja "Automatic Field Weakening". Zalecam wlaczyc ta opcje, niz mieszac sie w manualnych ustawieniach FW. Automatic FW ma o wiele lepszy performance niz Manual FW *
 
 #### $${\color{red}Xiaomi Mi Pro 2 }$$
 -Throttle
@@ -62,6 +62,7 @@ Możesz użyc tych, co podałem na dole:
 
 W zakładce Field Weakening, wlaczamy dla trybu sport.
 * 20 kmh, 0A 
+
 
 Variable Field current
 
