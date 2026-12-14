@@ -2,6 +2,8 @@
 # SHFW Po Polsku
 SHFW Po polsku to poradnik jak zainstalować oprogramowanie SHFW (Scooter Hacking Firmware) oraz jak zrobić downgrade wersji BLE używając programatora STM8 i STM32 ST-Link V2.
 
+Uwaga! Niektore kroki poradnika sa nieaktualne i wymagaja poprawek (14.12.2026), poniewaz nie interesuje juz sie za bardzo w scooterhacking, aktualizacja moze zajac troche czasu. Kroki jak zflashowac SHFW sa dalej aktualne.
+
 
 
 
